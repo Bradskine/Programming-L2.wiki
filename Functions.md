@@ -13,3 +13,14 @@ ballmove() will make ball move.
 
 
 gameOver() will end the game bring up game over screen
+
+ drawPaddle(); //funciotns to create draw and make paddle move
+   paddleMove();  //makes the paddle move and checks if it is of screen
+  drawScore();     //draws the lifes and level count at top of screen
+  drawBalls();      //draws the balls with foreach(drawIMG()>..
+  ballMove();    //makes the ball move and checks if tocuhing paddle walls roof or bricks
+  nlBall();       //makes the ball follow the paddle at the start of each level until player clicks mouse
+  drawBricks();   //draws the bicks in array with foreach loop 
+   updateLevel();   //updates the variablse for new level eg rowCouunt, columnCounty, speeds and height/ widths
+   gameOver();      //activates when lives is less than zero and brings up the game over screen 
+   drawPowerUp();    // draws the powerup when active and makes it move down till hits bottom of screen of playeree cathes it
