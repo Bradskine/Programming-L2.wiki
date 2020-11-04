@@ -1,1 +1,1 @@
-Welcome to the Programming-L2 wikio of my game
+THis is the wiki for the Bradskines game.
