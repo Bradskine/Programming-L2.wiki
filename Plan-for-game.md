@@ -5,3 +5,5 @@ To lose the game the player will have to miss the ball a certain amount of times
 Will be powerups including one that makes more balls on the screen to make the game less boring and also help in the harder levels
 
 Will make levels get harder by adding more bricks speeding up the ball and making the bricks stronger.
+
+The paddle will be moved with the mouse and the after each level the ball will reset to the paddle.
